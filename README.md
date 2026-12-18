@@ -29,6 +29,7 @@ Not chasing certifications. Building the actual foundation.
 |---|---|
 | [`js-core`](https://github.com/XypherCore/js-core) | Raw JavaScript — exercises, concepts, and builds from the ground up |
 | [`python-core`](https://github.com/XypherCore/python-core) | Python mastery: exercises, OOP, automation, and builds from the ground up |
+| [Monitrail](https://github.com/XypherCore/monitrail) | MIT-licensed website monitoring with incident alerts and public status pages. [Project showcase](https://github.com/XypherCore/monitrail/blob/main/docs/showcase.md) · [Live Aelvon status](https://monitrail.duckdns.org/status/op-loki) |
 | More coming | Each stage of Ascension-X gets its own repo |
 
 ---
