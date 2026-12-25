@@ -46,9 +46,3 @@ A structured 21-phase self-built curriculum across:
 > Currently on Phase 3 of 21. No shortcuts.
 
 ---
-
-<div align="center">
-
-*The goal isn't a job. It's to build a spaceship.*
-
-</div>
